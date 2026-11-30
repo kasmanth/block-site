@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Block Site</title>
+  <style>
+    body {
+      width: 300px;
+      margin: 0;
+      padding: 12px;
+      font: 13px/1.4 system-ui, sans-serif;
+    }
+    form {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    input {
+      flex: 1;
+      min-width: 0;
+      padding: 6px 8px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    button {
+      padding: 6px 10px;
+      border: 0;
+      border-radius: 6px;
+      background: #2563eb;
+      color: #fff;
+      cursor: pointer;
+    }
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 0;
+      border-top: 1px solid #eee;
+    }
+    li button {
+      padding: 2px 8px;
+      background: #eee;
+      color: #555;
+    }
+    .empty {
+      color: #888;
+    }
+    #error {
+      color: #b91c1c;
+      margin: 0 0 8px;
+    }
+  </style>
+</head>
+<body>
+  <form id="form">
+    <input id="site" placeholder="example.com" autocomplete="off" autofocus>
+    <button type="submit">Block</button>
+  </form>
+  <p id="error" hidden></p>
+  <ul id="list"></ul>
+  <script src="popup.js"></script>
+</body>
+</html>
